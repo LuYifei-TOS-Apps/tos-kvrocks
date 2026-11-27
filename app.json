@@ -1,0 +1,33 @@
+{
+  "id": "kvrocks",
+  "recipe": "kvrocks-v1",
+  "version": "2.17.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-kvrocks#readme",
+  "official": "https://kvrocks.apache.org/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Apache Kvrocks",
+      "auth": "Apache Software Foundation",
+      "descript": "Store persistent key-value data in RocksDB using Redis-compatible clients.",
+      "important": "Connect to TCP port 19284 with the generated password described in the setup guide.",
+      "release_note": "Initial TOS package based on Apache Kvrocks 2.17.0."
+    },
+    "zh-cn": {
+      "name": "Apache Kvrocks",
+      "auth": "Apache 软件基金会",
+      "descript": "使用 Redis 兼容客户端，将键值数据持久存储在 RocksDB 中。",
+      "important": "通过 TCP 19284 端口连接，初始密码见使用说明。",
+      "release_note": "基于 Apache Kvrocks 2.17.0 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "Apache Kvrocks",
+      "auth": "Apache 軟體基金會",
+      "descript": "使用 Redis 相容用戶端，將鍵值資料持久儲存在 RocksDB。",
+      "important": "透過 TCP 19284 連接埠連接，初始密碼請參閱使用說明。",
+      "release_note": "以 Apache Kvrocks 2.17.0 為基礎的首個 TOS 版本。"
+    }
+  }
+}
